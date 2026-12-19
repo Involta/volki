@@ -1,0 +1,47 @@
+@font-face {
+  font-family: "Involta Volki";
+  src: url("./woff2/InvoltaVolki-Light.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Involta Volki";
+  src: url("./woff2/InvoltaVolki-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Involta Volki";
+  src: url("./woff2/InvoltaVolki-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Involta Volki";
+  src: url("./woff2/InvoltaVolki-SemiBold.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Involta Volki";
+  src: url("./woff2/InvoltaVolki-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Involta Volki";
+  src: url("./woff2/InvoltaVolki-ExtraBold.woff2") format("woff2");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,13 @@
+Involta Volki
+Copyright (c) 2026, Involta
+SIL Open Font License 1.1
+
+1.000   First public edition
+Family name changed from Involta to Involta Volki.
+Six static TTF files and six WOFF2 files for self-hosting.
+Light 300, Regular 400, Medium 500, SemiBold 600, Bold 700, ExtraBold 800.
+199 encoded characters and 214 glyphs per weight.
+Basic Latin, Russian Cyrillic, figures, punctuation, currencies and symbols.
+
+0.920   Involta
+Earlier build. The 1.000 edition retains its outlines, spacing and kerning.

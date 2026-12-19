@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Involta Volki — Priceless. Literally.</title>
+<meta name="description" content="A typeface for interfaces. Try Involta Volki in English and Russian. Free forever.">
+<meta property="og:image" content="https://raw.githubusercontent.com/Involta/volki/main/specimen/cover.png">
+<meta name="theme-color" content="#101117">
+<link rel="stylesheet" href="fonts/volki.css">
+<style>
+*{box-sizing:border-box}
+:root{--blue:#121214;--green:#ffd2be;--paper:#fffbf4;--ink:#28241e;--line:#d9cfc4;--dim:#715e4c;--link:#a23519}
+body{margin:0;color:var(--ink);background:var(--paper);font:400 17px/1.38 "Involta Volki",sans-serif;font-synthesis:none}
+body.night{--paper:#11142a;--ink:#f5f5ed;--line:#393e54;--dim:#c6cad8;--link:var(--green)}
+button,input,textarea{font:inherit;color:inherit}
+button,a{cursor:pointer}
+button{padding:0;background:none;border:none}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.21em}
+button:hover,a:hover{opacity:.8}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.wrap{width:min(90vw,1320px);margin:auto}
+header,nav,.flex,footer,.tabs,.tools{display:flex;align-items:center;justify-content:space-between;gap:1.25rem}
+.hero{background:linear-gradient(132deg,#fffbf4,#d7e2fb);color:#131621}
+header{padding:23px 0}
+header b{font-weight:600;font-size:clamp(21px,2.1vw,30px)}
+header a{text-decoration:none}
+header button{text-decoration:underline;text-underline-offset:4px}
+header nav{gap:26px}
+.download{display:inline-block;padding:12px 20px;font-weight:500;color:#fff;background:var(--blue);border-radius:12px;text-decoration:none}
+.mast{width:min(940px,100%);margin:auto;padding:clamp(24px,3vw,48px) 0 clamp(46px,5.6vw,90px);font-size:clamp(19px,2.1vw,27px)}
+section{padding:58px 0;border-bottom:1px solid var(--line)}
+h2{font-size:clamp(38px,5vw,78px);line-height:1.08;font-weight:500;margin:0}
+.tabs{gap:22px;flex-wrap:wrap}
+.tabs button{color:var(--dim);padding-bottom:2px}
+.tabs button[aria-pressed=true]{color:var(--link);border-bottom:2px solid}
+.tools{margin:32px 0 24px;flex-wrap:wrap}
+.tools label{display:flex;align-items:center;gap:12px}
+input[type=range]{accent-color:var(--link);width:clamp(100px,14vw,220px);margin:0}
+output{min-width:4em;font-weight:500}
+textarea{width:100%;font-size:20px;font-weight:400;display:block;padding:.8em 1em;background:transparent;resize:vertical;border:1px solid var(--line);border-radius:9px;height:3.15em;margin-bottom:25px}
+#note{display:block;font-size:15px;margin:-12px 0 22px;color:var(--link);overflow-wrap:anywhere}
+#note:empty{display:none}
+.line{display:grid;grid-template-columns:20% 1fr;align-items:center;border-top:1px solid var(--line);padding:21px 0}
+.label{font-size:15px;color:var(--dim)}
+.label b{font-weight:500;color:var(--link);display:inline-block;min-width:47px}
+.sample{min-width:0;letter-spacing:var(--spacing,0);font-size:var(--size,60px);white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.17}
+#tester{padding-bottom:27px}
+#story{display:grid;grid-template-columns:1.15fr 1fr;gap:8%;align-items:start}
+#story p{margin:0;font-size:clamp(22px,2.15vw,34px);line-height:1.3}
+#story h2{color:var(--link)}
+#inventory{margin:36px 0;text-wrap:pretty;display:grid;grid-template-columns:repeat(auto-fit,minmax(55px,1fr));border:1px solid var(--line);border-right:none;border-bottom:none}
+#inventory button{font-size:29px;aspect-ratio:1/1;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+#inventory button:hover,#inventory button[aria-pressed=true]{background:var(--blue);color:white;opacity:1}
+#inspect{display:grid;grid-template-columns:1fr 1fr;align-items:center}
+#inspect .shapes{display:flex;justify-content:space-between;font-size:clamp(36px,5vw,80px);line-height:1.4;flex-wrap:wrap}
+#charname{color:var(--link);font-size:22px}
+footer{padding:30px 0 45px;font-size:15px;flex-wrap:wrap}
+@media(max-width:850px){
+body{font-size:16px}
+nav{gap:15px!important}.line{grid-template-columns:22% 1fr}.label b{min-width:38px}.tools{gap:14px}
+}
+@media(max-width:670px){
+header{padding:16px 0;flex-wrap:wrap;gap:12px}
+header nav{gap:12px!important;font-size:14px}
+header nav a:first-child,header nav a:nth-child(2){display:none}
+header b{font-size:19px}
+.download{font-size:14px;padding:10px 14px}
+.mast{font-size:clamp(16px,4.35vw,20px);padding:13px 0 36px}
+.mast .mail{padding:1.22em 1.17em}
+.mast .mail h1{font-size:1.62em;text-wrap:balance}
+.mast .reply{font-size:15px;min-height:41px}
+.mast .by span,.mast time{font-size:14px}
+section{padding:36px 0}.flex{align-items:start;flex-direction:column;gap:20px}
+.tabs{gap:17px}.tools{margin:22px 0 20px}.tools label{width:100%;display:grid;grid-template-columns:80px 1fr 60px}
+input[type=range]{width:100%}output{text-align:right}
+textarea{font-size:18px;height:4.6em;margin-bottom:18px}.line{display:block;padding:16px 0}.label{margin-bottom:8px;font-size:14px}
+#story{display:block}#story h2{margin-bottom:20px}
+#inventory{grid-template-columns:repeat(auto-fit,minmax(39px,1fr));margin:22px 0}#inventory button{font-size:22px}
+#inspect{display:block}#inspect .shapes{margin-top:12px}footer nav{flex-wrap:wrap}.tools button{color:var(--link)}
+}
+.hero{background:var(--paper);color:var(--ink)}
+.hero .wrap{max-width:1280px}
+@media(max-width:670px){.hero .wrap{width:100%}header{padding-inline:5vw}}
+.mast{width:100%;padding:0}
+.mast a{display:block}
+.mast a:hover{opacity:1}
+.mast img{width:100%;height:auto;display:block}
+@media(max-width:365px){header b{font-size:16px}.download{padding:9px;font-size:13px}header nav{gap:8px!important}}
+.hero{background:#101117;color:#fff}.hero .download{background:#fff;color:#101117}.hero .download{background:#ff6855;color:#180f10;border-radius:40px}</style>
+</head>
+<body>
+<div class="hero"><div class="wrap">
+<header><b>Involta Volki</b><nav><a href="#glyphs" data-ru="Символы">Characters</a><a href="https://github.com/Involta/volki">GitHub →</a><button id="lang">Русский</button><a class="download" download="Involta-Volki.zip" href="https://github.com/Involta/volki/raw/refs/heads/main/download/Involta-Volki.zip" data-ru="Скачать ↓">Download ↓</a></nav></header>
+<div class="mast">
+<a href="https://github.com/Involta/volki/raw/refs/heads/main/download/Involta-Volki.zip" download="Involta-Volki.zip"><img src="specimen/cover.png" width="1280" height="640" alt="Download Involta Volki — free forever"></a>
+</div></div></div>
+<main class="wrap">
+<section id="tester">
+<div class="flex"><h2 data-ru="Ваши слова">Your words</h2>
+<div class="tabs"><button data-mode="0" data-ru="Алфавиты">Latin + Cyrillic</button><button data-mode="1" data-ru="Интерфейс">Interface</button><button data-mode="2" data-ru="Цифры">Numbers</button></div></div>
+<div class="tools">
+<label><span data-ru="Размер">Size</span><input type="range" id="size" min="12" max="144"><output id="px" for="size"></output></label>
+<label><span data-ru="Интервал">Tracking</span><input type="range" id="space" min="-6" max="15" value="0"><output id="em" for="space"></output></label>
+<button id="reset" data-ru="Сбросить">Reset</button><button id="theme" aria-pressed="false">Dark mode</button>
+</div>
+<textarea id="entry" aria-label="Type here / Введите текст" spellcheck="false" maxlength="220"></textarea>
+<span id="note" role="status"></span>
+<div id="lines"></div>
+</section>
+<section id="story">
+<h2 data-ru="Бесплатно и навсегда.">Free forever.</h2>
+<p data-ru="Буквы достались нам в наследство от тех, кто писал до нас. Мы дарим этот шрифт всем, кто будет писать после.">Every letter we write was passed down to us. This is our gift to everyone who writes next.</p>
+</section>
+<section id="glyphs">
+<div class="flex"><h2 data-ru="Символы">Characters</h2><span data-ru="Выберите знак для сравнения">Select a character to compare weights</span></div>
+<div id="inventory"></div>
+<div id="inspect"><span id="charname"></span><div class="shapes"></div></div>
+</section>
+</main>
+<footer class="wrap"><span>© 2026 Involta &nbsp; / &nbsp; Volki 1.000</span><nav><a href="OFL.txt">SIL OFL 1.1</a><a href="https://github.com/Involta/volki/issues" data-ru="Обратная связь">Feedback</a><a class="download" download="Involta-Volki.zip" href="https://github.com/Involta/volki/raw/refs/heads/main/download/Involta-Volki.zip" data-ru="Скачать ↓">Download ↓</a></nav></footer>
+<script>
+const $=id=>document.getElementById(id)
+const chars=" !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_abcdefghijklmnopqrstuvwxyz{|}~\u00a0\u00a2\u00a3\u00a5\u00a9\u00ab\u00ae\u00b0\u00b1\u00bb\u00d7\u00f7\u0401\u0410\u0411\u0412\u0413\u0414\u0415\u0416\u0417\u0418\u0419\u041a\u041b\u041c\u041d\u041e\u041f\u0420\u0421\u0422\u0423\u0424\u0425\u0426\u0427\u0428\u0429\u042a\u042b\u042c\u042d\u042e\u042f\u0430\u0431\u0432\u0433\u0434\u0435\u0436\u0437\u0438\u0439\u043a\u043b\u043c\u043d\u043e\u043f\u0440\u0441\u0442\u0443\u0444\u0445\u0446\u0447\u0448\u0449\u044a\u044b\u044c\u044d\u044e\u044f\u0451\u2009\u2013\u2014\u2018\u2019\u201c\u201d\u2022\u2026\u202f\u2030\u20ac\u20b9\u20ba\u20bd\u20bf\u2116\u2122\u2190\u2191\u2192\u2193\u221e\u2248\u2260\u2264\u2265"
+const names=['Light','Regular','Medium','SemiBold','Bold','ExtraBold']
+const pairs=[['Volki / Волки','Волки / Volki'],['Save changes','Сохранить'],['09:41   1 250 ₽','09:41   1 250 ₽']]
+const buttons=[...document.querySelectorAll('[data-mode]')]
+let ru=new URLSearchParams(location.search).get('lang')==='ru',mode=0
+const text=$('entry'), size=$('size'), space=$('space')
+const rows=names.map((name,i)=>{
+ const w=300+100*i
+ const row=document.createElement('div');row.className='line'
+ row.innerHTML='<div class="label"><b>'+w+'</b>'+name+'</div><div class="sample" style="font-weight:'+w+'"></div>'
+ $('lines').appendChild(row)
+ const ch=document.createElement('span');ch.style.fontWeight=w;ch.title=name
+ document.querySelector('.shapes').appendChild(ch)
+ return row.lastElementChild
+})
+function display(){
+ $('px').value=size.value+' px';$('em').value=space.value+'%'
+ $('lines').style.setProperty('--size',size.value+'px')
+ $('lines').style.setProperty('--spacing',space.value/100+'em')
+ const t=text.value||pairs[Math.max(mode,0)][+ru]
+ rows.forEach(el=>el.textContent=t)
+ const miss=[...new Set([...t].filter(c=>!chars.includes(c)&&c!=='\n'))]
+ $('note').textContent=miss.length?(ru?'Отсутствуют в шрифте — ':'Outside the character set — ')+miss.join(' '):''
+ buttons.forEach((b,i)=>b.setAttribute('aria-pressed',i===mode))
+}
+function pick(i){mode=i;text.value=pairs[i][+ru];display()}
+function reset(){size.value=Math.min(86,Math.max(25,Math.floor(innerWidth/(innerWidth<671?16:17))));space.value=0;pick(0)}
+function theme(){
+ const dark=document.body.classList.contains('night')
+ $('theme').setAttribute('aria-pressed',dark)
+ $('theme').textContent=ru?(dark?'Светлая тема':'Тёмная тема'):(dark?'Light mode':'Dark mode')
+}
+function language(){
+ document.documentElement.lang=ru?'ru':'en'
+ $('lang').textContent=ru?'English':'Русский'
+ document.querySelectorAll('[data-ru]').forEach(el=>{if(!el.dataset.en)el.dataset.en=el.innerHTML;el.innerHTML=ru?el.dataset.ru:el.dataset.en})
+ if(mode>=0)pick(mode);else display()
+ theme()
+}
+$('theme').onclick=()=>{document.body.classList.toggle('night');theme()}
+$('lang').onclick=()=>{ru=!ru;language()}
+$('reset').onclick=reset
+buttons.forEach((b,i)=>b.onclick=()=>pick(i))
+text.oninput=()=>{mode=-1;display()}
+size.oninput=space.oninput=display
+let selected
+const ordered='ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyzАБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯабвгдеёжзийклмнопрстуфхцчшщъыьэюя0123456789'
+for(const c of [...new Set(ordered+chars)]){
+ if(/\s/.test(c))continue
+ const el=document.createElement('button');el.textContent=c;el.setAttribute('aria-pressed',false)
+ el.title='U+'+c.codePointAt(0).toString(16).padStart(4,'0').toUpperCase()
+ el.onclick=()=>{
+ if(selected)selected.setAttribute('aria-pressed',false)
+ selected=el;el.setAttribute('aria-pressed',true);$('charname').textContent=c+'   /   '+el.title
+ document.querySelectorAll('.shapes span').forEach(n=>n.textContent=c)
+ }
+ $('inventory').appendChild(el)
+ if(c==='V')el.click()
+}
+reset();language()
+</script></body></html>
