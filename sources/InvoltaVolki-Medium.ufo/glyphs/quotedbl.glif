@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="quotedbl" format="2">
+  <advance width="2058"/>
+  <unicode hex="0022"/>
+  <outline>
+    <contour>
+      <point x="865" y="2933" type="line"/>
+      <point x="816" y="1761" type="line"/>
+      <point x="469" y="1761" type="line"/>
+      <point x="420" y="2933" type="line"/>
+    </contour>
+    <contour>
+      <point x="1637" y="2933" type="line"/>
+      <point x="1588" y="1761" type="line"/>
+      <point x="1241" y="1761" type="line"/>
+      <point x="1192" y="2933" type="line"/>
+    </contour>
+  </outline>
+</glyph>

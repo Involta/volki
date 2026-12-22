@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="glyph00209" format="2">
+  <outline>
+    <contour>
+      <point x="588" y="2528" type="qcurve"/>
+      <point x="452" y="2528"/>
+      <point x="260" y="2708"/>
+      <point x="260" y="2836" type="qcurve"/>
+      <point x="260" y="2964"/>
+      <point x="452" y="3144"/>
+      <point x="588" y="3144" type="qcurve"/>
+      <point x="724" y="3144"/>
+      <point x="918" y="2964"/>
+      <point x="918" y="2836" type="qcurve"/>
+      <point x="918" y="2708"/>
+      <point x="724" y="2528"/>
+    </contour>
+  </outline>
+</glyph>

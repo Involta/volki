@@ -1,0 +1,5 @@
+fonttools==4.57.0
+uharfbuzz==0.50.2
+Brotli==1.1.0
+fs==2.4.16
+setuptools==75.8.0

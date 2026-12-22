@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="V" format="2">
+  <advance width="2867"/>
+  <unicode hex="0056"/>
+  <outline>
+    <contour>
+      <point x="2725" y="2886" type="line"/>
+      <point x="1696" y="0" type="line"/>
+      <point x="1178" y="0" type="line"/>
+      <point x="142" y="2886" type="line"/>
+      <point x="623" y="2886" type="line"/>
+      <point x="1154" y="1324" type="line"/>
+      <point x="1212" y="1150"/>
+      <point x="1277" y="944" type="qcurve"/>
+      <point x="1347" y="720"/>
+      <point x="1424" y="465" type="qcurve"/>
+      <point x="1436" y="456"/>
+      <point x="1447" y="446" type="qcurve"/>
+      <point x="1529" y="723"/>
+      <point x="1604" y="958" type="qcurve"/>
+      <point x="1667" y="1162"/>
+      <point x="1723" y="1334" type="qcurve"/>
+      <point x="2243" y="2886" type="line"/>
+    </contour>
+  </outline>
+</glyph>

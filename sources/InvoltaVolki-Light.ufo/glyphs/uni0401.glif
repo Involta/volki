@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0401" format="2">
+  <advance width="2436"/>
+  <unicode hex="0401"/>
+  <outline>
+    <contour>
+      <point x="403" y="0" type="line"/>
+      <point x="403" y="2894" type="line"/>
+      <point x="2122" y="2894" type="line"/>
+      <point x="2122" y="2647" type="line"/>
+      <point x="678" y="2647" type="line"/>
+      <point x="678" y="1592" type="line"/>
+      <point x="2040" y="1592" type="line"/>
+      <point x="2040" y="1346" type="line"/>
+      <point x="678" y="1346" type="line"/>
+      <point x="678" y="248" type="line"/>
+      <point x="2136" y="248" type="line"/>
+      <point x="2136" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="866" y="3314" type="qcurve"/>
+      <point x="791" y="3315"/>
+      <point x="738" y="3367" type="qcurve"/>
+      <point x="686" y="3419"/>
+      <point x="685" y="3494" type="qcurve"/>
+      <point x="686" y="3569"/>
+      <point x="738" y="3622" type="qcurve"/>
+      <point x="791" y="3673"/>
+      <point x="866" y="3674" type="qcurve"/>
+      <point x="941" y="3673"/>
+      <point x="993" y="3622" type="qcurve"/>
+      <point x="1045" y="3569"/>
+      <point x="1046" y="3494" type="qcurve"/>
+      <point x="1045" y="3419"/>
+      <point x="993" y="3367" type="qcurve"/>
+      <point x="941" y="3315"/>
+    </contour>
+    <contour>
+      <point x="1675" y="3314" type="qcurve"/>
+      <point x="1599" y="3315"/>
+      <point x="1548" y="3367" type="qcurve"/>
+      <point x="1495" y="3419"/>
+      <point x="1494" y="3494" type="qcurve"/>
+      <point x="1495" y="3569"/>
+      <point x="1548" y="3622" type="qcurve"/>
+      <point x="1599" y="3673"/>
+      <point x="1675" y="3674" type="qcurve"/>
+      <point x="1750" y="3673"/>
+      <point x="1802" y="3622" type="qcurve"/>
+      <point x="1854" y="3569"/>
+      <point x="1855" y="3494" type="qcurve"/>
+      <point x="1854" y="3419"/>
+      <point x="1802" y="3367" type="qcurve"/>
+      <point x="1750" y="3315"/>
+    </contour>
+  </outline>
+</glyph>

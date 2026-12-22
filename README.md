@@ -1,6 +1,6 @@
 [![Download Involta Volki for free (ZIP)](specimen/cover.png)](https://github.com/Involta/volki/raw/refs/heads/main/download/Involta-Volki.zip)
 
-**[Download the family](https://github.com/Involta/volki/raw/refs/heads/main/download/Involta-Volki.zip)** &nbsp; · &nbsp; [Try offline (ZIP)](https://github.com/Involta/volki/raw/refs/heads/main/download/Involta-Volki-Demo.zip) &nbsp; · &nbsp; [Use on the web](#use-on-the-web) &nbsp; · &nbsp; [По-русски](README.ru.md)
+**[Download the family](https://github.com/Involta/volki/raw/refs/heads/main/download/Involta-Volki.zip)** &nbsp; · &nbsp; [Try offline (ZIP)](https://github.com/Involta/volki/raw/refs/heads/main/download/Involta-Volki-Demo.zip) &nbsp; · &nbsp; [Use on the web](#use-on-the-web) &nbsp; · &nbsp; [Source files](sources) &nbsp; · &nbsp; [По-русски](README.ru.md)
 
 **Involta Volki** is a typeface for interfaces. Every word and number on the cover is set in Volki.
 
@@ -31,6 +31,12 @@ Copy [fonts](fonts) beside your HTML file. Keep the stylesheet and `woff2` folde
   h1 { font-weight: 700; }
 </style>
 ```
+
+## Build from source
+
+We reconstructed the [editable sources](sources) from the published 1.000 release. Each weight has a UFO project for outlines and spacing, plus a TTX file for kerning and other OpenType tables.
+
+[Download the project](https://github.com/Involta/volki/archive/refs/heads/main.zip) and follow the [build guide](docs/BUILD.md) to reproduce all six TTFs and six WOFF2s byte for byte.
 
 ## Make it yours
 

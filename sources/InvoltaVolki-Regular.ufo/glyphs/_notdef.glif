@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name=".notdef" format="2">
+  <advance width="2688"/>
+  <outline>
+  </outline>
+  <lib>
+    <dict>
+      <key>ru.involta.emptyLSB</key>
+      <integer>656</integer>
+    </dict>
+  </lib>
+</glyph>

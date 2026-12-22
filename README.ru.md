@@ -1,6 +1,6 @@
 [![Скачать шрифт Involta Volki бесплатно (ZIP)](specimen/cover.png)](https://github.com/Involta/volki/raw/refs/heads/main/download/Involta-Volki.zip)
 
-**[Скачать шрифт](https://github.com/Involta/volki/raw/refs/heads/main/download/Involta-Volki.zip)** &nbsp; · &nbsp; [Демо офлайн (ZIP)](https://github.com/Involta/volki/raw/refs/heads/main/download/Involta-Volki-Demo.zip) &nbsp; · &nbsp; [Для сайта](#для-сайта) &nbsp; · &nbsp; [English](README.md)
+**[Скачать шрифт](https://github.com/Involta/volki/raw/refs/heads/main/download/Involta-Volki.zip)** &nbsp; · &nbsp; [Демо офлайн (ZIP)](https://github.com/Involta/volki/raw/refs/heads/main/download/Involta-Volki-Demo.zip) &nbsp; · &nbsp; [Для сайта](#для-сайта) &nbsp; · &nbsp; [Исходники](sources) &nbsp; · &nbsp; [English](README.md)
 
 **Involta Volki** — шрифт для интерфейсов. Весь текст на обложке набран шрифтом Volki.
 
@@ -31,6 +31,12 @@
   h1 { font-weight: 700; }
 </style>
 ```
+
+## Сборка из исходников
+
+Мы восстановили [редактируемые исходники](sources) из опубликованной версии 1.000. Для каждого начертания есть проект UFO с контурами и ширинами глифов и файл TTX с кернингом и другими таблицами OpenType.
+
+[Скачайте проект](https://github.com/Involta/volki/archive/refs/heads/main.zip) и следуйте [инструкции по сборке](docs/BUILD.ru.md). Все шесть TTF и шесть WOFF2 можно воспроизвести с точностью до байта.
 
 ## Лицензия и обратная связь
 

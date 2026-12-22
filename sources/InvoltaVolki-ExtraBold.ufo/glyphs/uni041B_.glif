@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni041B" format="2">
+  <advance width="3125"/>
+  <unicode hex="041B"/>
+  <outline>
+    <contour>
+      <point x="2814" y="-15" type="line"/>
+      <point x="2103" y="-15" type="line"/>
+      <point x="2103" y="2309" type="line"/>
+      <point x="1371" y="2309" type="line"/>
+      <point x="1294" y="1200" type="line"/>
+      <point x="1269" y="825"/>
+      <point x="1179" y="566" type="qcurve"/>
+      <point x="1104" y="350"/>
+      <point x="979" y="216" type="qcurve"/>
+      <point x="863" y="92"/>
+      <point x="702" y="33" type="qcurve"/>
+      <point x="532" y="-30"/>
+      <point x="308" y="-30" type="qcurve"/>
+      <point x="251" y="-30"/>
+      <point x="207" y="-25" type="qcurve"/>
+      <point x="162" y="-20"/>
+      <point x="137" y="-15" type="qcurve"/>
+      <point x="137" y="584" type="line"/>
+      <point x="158" y="582"/>
+      <point x="187" y="579" type="qcurve"/>
+      <point x="217" y="576"/>
+      <point x="249" y="576" type="qcurve"/>
+      <point x="370" y="576"/>
+      <point x="441" y="639" type="qcurve"/>
+      <point x="520" y="705"/>
+      <point x="563" y="855" type="qcurve"/>
+      <point x="592" y="948"/>
+      <point x="609" y="1073" type="qcurve"/>
+      <point x="627" y="1198"/>
+      <point x="637" y="1352" type="qcurve"/>
+      <point x="733" y="2886" type="line"/>
+      <point x="2814" y="2886" type="line"/>
+    </contour>
+  </outline>
+</glyph>
